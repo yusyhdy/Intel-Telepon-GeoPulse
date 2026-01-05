@@ -1,0 +1,7 @@
+{
+  "name": "GeoPulse Phone Intel",
+  "description": "A sophisticated OSINT-style phone number analysis and location metadata tracker using Gemini AI to provide regional insights and carrier details.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
